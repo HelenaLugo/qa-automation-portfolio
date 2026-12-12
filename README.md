@@ -11,7 +11,7 @@ My journey from manual QA to QA Automation Engineer.
 
 ## Roadmap (26 weeks)
 - [x] Week 1: Environment setup and Git
-- [ ] Week 2: GitHub and this repository
+- [x] Week 2: GitHub and this repository
 - [ ] Weeks 3-5: TypeScript
 - [ ] Weeks 6-11: Playwright UI testing
 - [ ] Weeks 12-14: Playwright API testing
