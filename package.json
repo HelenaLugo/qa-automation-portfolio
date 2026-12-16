@@ -1,4 +1,9 @@
 {
+  "name": "qa-automation-portfolio",
+  "private": true,
+  "scripts": {
+    "typecheck": "tsc --noEmit"
+  },
   "devDependencies": {
     "typescript": "^7.0.2"
   }
